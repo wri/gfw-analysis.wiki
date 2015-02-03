@@ -35,6 +35,7 @@ The initial mangroves dataset can be found here: http://earthenginepartners.apps
 --Add fields for Region and Script_ID (=objectID in field calculator)
 
 --Run the python script (this script will run the Tabulate Area GP tool on each objectID and then append it into one table)
+* [Python Script](http://wri-data.s3.amazonaws.com/Mangroves/enhanced_tabulate_area.py)
 * Convert values from SqM to HA (using field calculator, divide values by 10,000)
 
 __________________________________________________________________________________________________________________
