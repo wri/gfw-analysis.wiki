@@ -3,7 +3,6 @@ Welcome to the gfw-analysis wiki!
 Analysis processes performed by Blue Raster are documented on respective wiki pages. Below is a list to links of analysis results.
 
 [BIOMASS LOSS BY COUNTRY](http://gfw2-data.s3.amazonaws.com/analyses/biomass_loss_analysis/biomass_loss_global.xlsx)
-
 *includes Indonesia primary forest and Columbia Amazon
 
 [BRAZIL PROTECTED AREAS](http://gfw2-data.s3.amazonaws.com/analyses/biomass_loss_analysis/biomass_loss_protected_areas_bra.xlsx)
