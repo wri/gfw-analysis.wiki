@@ -6,6 +6,8 @@
 Last updated: 1/29/2015
 ____________________________________________________________________________________________________________________
 
+![Biomass Loss Analysis Workflow Simplified](http://gfw2-data.s3.amazonaws.com/analyses/biomass_loss_analysis/biomass_loss_analysis_workflow_simplified.PNG)
+
 **Step One - WHRC Data Preparation**
 * Download the Tiffs using FTP
 * Create a new Mosaic dataset, add Tiffs folder as the Workspace
