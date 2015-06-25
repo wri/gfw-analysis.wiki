@@ -43,7 +43,7 @@ Reclass pixels which should not be included in your calulation to NoData, reclas
 
 For example, if you want to calculate the area for tree cover loss for the years 2006 - 2013, reclass values 0-5 to NoData and 6-13 to 1.
 
-If you want to calcualte the area of total tree cover loss, reclass value 0 to NoData and 1-13 to 1
+If you want to calculate the area of total tree cover loss, reclass value 0 to NoData and 1-13 to 1
 
 **4) Calculate zonal statistics**
 
