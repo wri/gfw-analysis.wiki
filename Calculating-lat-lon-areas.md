@@ -72,6 +72,6 @@ _Environment settings:_
 _Raster analysis -> Mask_
 Select your mask layer
 
-The output will give you the sum of all area pixels which fall into your area of interest and which are covered by your mask layer.
+The output will give you the total area of all pixels in you mask layer which fall into your area of interest.
 
 If you want to calculate areas for different years you will need to create mask layers for each year and run the zonal statistic tool several time. 
