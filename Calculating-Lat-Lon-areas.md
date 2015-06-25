@@ -48,28 +48,29 @@ If you want to calculate the area of total tree cover loss, reclass value 0 to N
 **4) Calculate zonal statistics**
 
 Calculate zonal statistics (Spatial Analyst Tools -> Zonal -> Zonal statistics as table)
+
 Use the following parameters:
 
-_Input raster or feature zone data:_
+_**Input raster or feature zone data:**_
 Select your feature class (polygon layer)
 
-_Zone field:_
+_**Zone field:**_
 Select an attribute of your feature class which uniquely identifies the zone. A zone can consist of one or many polygons. For the latter, make sure that all polygons for that zone of the same attribute value.
 
-_Input value raster:_
+_**Input value raster:**_
 Select you area raster
 
-_Output table:_
+_**Output table:**_
 Select an output table. This should be located in a file or personal geodatabase.
 
-_Ignore NoData in calculation:_
+_**Ignore NoData in calculation:**_
 keep checked
 
-_Statistic type:_
+_**Statistic type:**_
 SUM
 
-_Environment settings:_
-_Raster analysis -> Mask_
+_**Environment settings:**_
+_**Raster analysis -> Mask**_
 Select your mask layer
 
 The output will give you the total area of all pixels in you mask layer which fall into your area of interest.
