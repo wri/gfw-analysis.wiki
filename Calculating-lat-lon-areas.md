@@ -34,6 +34,7 @@ Area rasters follow the same naming convention as Hanson datasets using upper le
 For your area calculation you will need an area of interest. This can be for example a feature class containing one or many polygons.
 
 3) Create mask raster 
+
 You will need to create a mask layer from pixels which should be included in the area calculation (ie all tree cover loss pixels for a specific year). 
 
 Use the reclassify tool (Spatial Analyst tool -> Reclass -> Reclassify).
