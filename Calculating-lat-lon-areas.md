@@ -25,7 +25,8 @@ This tutorial covers the main steps for calculating areas per pixel in ArcGIS us
 Use the geodesy toolbox to calculate pixel area for any lat/ long dataset based on geodesic formulars:
 https://github.com/wri/geodesy
 
-For you convenience, areas for Hanson 2012 and Hanson 2013 global datasets are already precalculated and can be downloaded here https://wri-dataupload.s3.amazonaws.com/area.rar
+For you convenience, areas for Hanson 2012 and Hanson 2013 global datasets are already precalculated and can be downloaded [here](https://wri-dataupload.s3.amazonaws.com/area.rar).
+
 Area rasters follow the same naming convention as Hanson datasets using upper left corner coordinates as identifier. There is one area tile for each Hanson tile.
 
 2) Define you area of interest
@@ -34,10 +35,13 @@ For your area calculation you will need an area of interest. This can be for exa
 
 3) Create mask raster 
 You will need to create a mask layer from pixels which should be included in the area calculation (ie all tree cover loss pixels for a specific year). 
+
 Use the reclassify tool (Spatial Analyst tool -> Reclass -> Reclassify).
+
 Reclass pixels which should not be included in your calulation to NoData, reclass all other values to 1.
 
 For example, if you want to calculate the area for tree cover loss for the years 2006 - 2013, reclass values 0-5 to NoData and 6-13 to 1.
+
 If you want to calcualte the area of total tree cover loss, reclass value 0 to NoData and 1-13 to 1
 
 4) Calculate zonal statistics
