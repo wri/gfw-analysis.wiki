@@ -20,7 +20,7 @@ In fact, we need to calculate areas per pixel.
 This tutorial covers the main steps for calculating areas per pixel in ArcGIS using the example of forest loss data.
 
 
-1) Calculate pixel area for raster dataset
+**1) Calculate pixel area for raster dataset**
 
 Use the geodesy toolbox to calculate pixel area for any lat/ long dataset based on geodesic formulars:
 https://github.com/wri/geodesy
@@ -29,11 +29,11 @@ For you convenience, areas for Hanson 2012 and Hanson 2013 global datasets are a
 
 Area rasters follow the same naming convention as Hanson datasets using upper left corner coordinates as identifier. There is one area tile for each Hanson tile.
 
-2) Define you area of interest
+**2) Define you area of interest**
 
 For your area calculation you will need an area of interest. This can be for example a feature class containing one or many polygons.
 
-3) Create mask raster 
+**3) Create mask raster** 
 
 You will need to create a mask layer from pixels which should be included in the area calculation (ie all tree cover loss pixels for a specific year). 
 
@@ -45,29 +45,31 @@ For example, if you want to calculate the area for tree cover loss for the years
 
 If you want to calcualte the area of total tree cover loss, reclass value 0 to NoData and 1-13 to 1
 
-4) Calculate zonal statistics
-Calculate zonal statistics (Spatial Analyst Tools -> Zonal -> Zonal statistics as table)
+**4) Calculate zonal statistics**
 
-Input raster or feature zone data:
+Calculate zonal statistics (Spatial Analyst Tools -> Zonal -> Zonal statistics as table)
+Use the following parameters:
+
+_Input raster or feature zone data:_
 Select your feature class (polygon layer)
 
-Zone field:
+_Zone field:_
 Select an attribute of your feature class which uniquely identifies the zone. A zone can consist of one or many polygons. For the latter, make sure that all polygons for that zone of the same attribute value.
 
-Input value raster:
+_Input value raster:_
 Select you area raster
 
-Output table:
+_Output table:_
 Select an output table. This should be located in a file or personal geodatabase.
 
-Ignore NoData in calculation:
+_Ignore NoData in calculation:_
 keep checked
 
-Statistic type:
+_Statistic type:_
 SUM
 
-Environment settings:
-Raster analysis -> Mask
+_Environment settings:_
+_Raster analysis -> Mask_
 Select your mask layer
 
 The output will give you the sum of all area pixels which fall into your area of interest and which are covered by your mask layer.
