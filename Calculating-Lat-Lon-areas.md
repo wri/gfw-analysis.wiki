@@ -1,6 +1,6 @@
 # Preliminary considerations
 
-Pixels of datasets stored in lat/ lon have a consistence width and height in degree; however their geodesic area varies, depending on latitude -> The further away from the equator, the smaller the pixel area.
+Pixels of datasets stored in lat/ lon have a consistence width and height in degree; however their geodesic area varies depending on latitude -> The further away from the equator, the smaller the pixel area.
 
 To understand why, have a look at the graphs below.
 
