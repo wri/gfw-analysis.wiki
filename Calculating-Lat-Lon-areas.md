@@ -51,25 +51,25 @@ Calculate zonal statistics (Spatial Analyst Tools -> Zonal -> Zonal statistics a
 
 Use the following parameters:
 
-_**Input raster or feature zone data: **_
+_**Input raster or feature zone data:**_
 Select your feature class (polygon layer)
 
 _**Zone field:**_
 Select an attribute of your feature class which uniquely identifies the zone. A zone can consist of one or many polygons. For the latter, make sure that all polygons for that zone of the same attribute value.
 
-_**Input value raster: **_
+_**Input value raster:**_
 Select you area raster
 
-_**Output table: **_
+_**Output table:**_
 Select an output table. This should be located in a file or personal geodatabase.
 
 _**Ignore NoData in calculation:**_
 keep checked
 
-_**Statistic type: **_
+_**Statistic type:**_
 SUM
 
-_**Environments... -> Raster analysis -> Mask: **_
+_**Environments... -> Raster analysis -> Mask:**_
 Select your mask layer
 
 The output will give you the total area of all pixels in you mask layer which fall into your area of interest.
