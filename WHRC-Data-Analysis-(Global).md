@@ -82,8 +82,35 @@ ________________________________________________________________________________
 **Step Four- Compile Results in Spreadsheet**
 * With all country tables generated and merged (one for Biomass and one for Hansen Area), open the merged DBFs in Excel*
 * Open a blank Excel file and enter the following fields in at the top (note that not all of these fields may be relevant to every analysis, but keep them in for consistency):*
+ * YEAR
+ * ISO
+ * CODE
+ * PIXEL COUNT BIOMASS
+ * BIOMASS SUM
+ * AREA M2 (Equal Area) SUM
+ * EQUAL AREA HA
+ * PIXEL COUNT AREA
+ * Equal Area HA Pixel Size
+ * Mg of Biomass to Tg C
+ * Total
+ * Description
+* Map the fields from the merged Biomass and Hansen Area to the new Excel sheet
+  * In the merged Biomass DBF:
+    * VALUE --> YEAR
+      * Delete zero (0) value and change 1 - 13 **to** 2001 - 2013
+    * COUNT --> PIXEL COUNT BIOMASS
+    * SUM --> BIOMASS SUM
+  * In the merged Area DBF:
+    * COUNT --> PIXEL COUNT AREA
+    * SUM --> AREA M2 (Equal Area) SUM
+  * The remaining fields are calculations
+    * EQUAL AREA HA = **AREA M2 (Equal Area) SUM / 10,000**
+    * Equal Area HA Pixel Size = **EQUAL AREA HA / PIXEL COUNT AREA**
+    * Mg of Biomass to Tg C = **BIOMASS SUM / 1,000,000**
+    * Total = **Equal Area HA Pixel Size * Mg of Biomass to Tg C**
 
 __________________________________________________________________________________________________________________
+
 
 **File locations for data referenced in this analysis:**
 
