@@ -76,4 +76,4 @@ The output will give you the total area of all pixels in you mask layer which fa
 
 If you want to calculate areas for different years you will need to create mask layers for each year and run the zonal statistic tool several time. 
 
-Afterwards we will need to join results into one table. You can to that by creating attribute joins between the output tables using the zone field as join field.
+Afterwards you will need to join results into one table. You can to that by creating attribute joins between the output tables using the zone field as join field.
